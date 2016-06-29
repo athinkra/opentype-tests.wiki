@@ -5,7 +5,7 @@
 ### Test 1
 
 **File**: http://athinkra.github.io/opentype-tests/bass/test/test01.html   
-**Features**: `rlig` for `DFLT{dflt}` and `bamu{dflt}`
+**Features**: `rlig` for `DFLT{dflt}` and `bass{dflt}`
 
 ### Test 2
 
@@ -16,7 +16,7 @@
 ### Test 3
 
 **File**: http://athinkra.github.io/opentype-tests/bass/test/test03.html   
-**Features**: `rlig` for `bamu{dflt}`
+**Features**: `rlig` for `bass{dflt}`
 
 ### Set 1 results
 
@@ -40,7 +40,7 @@
 ### Test 4
 
 **File**:    
-**Features**: `liga` for `DFLT{dflt}` and `bamu{dflt}`
+**Features**: `liga` for `DFLT{dflt}` and `bass{dflt}`
 
 ### Test 5
 
@@ -50,14 +50,14 @@
 ### Test 6
 
 **File**:    
-**Features**: `liga` for `bamu{dflt}`
+**Features**: `liga` for `bass{dflt}`
 
 ## Set 3
 
 ### Test 7
 
 **File**:    
-**Features**: `clig` for `DFLT{dflt}` and `bamu{dflt}`
+**Features**: `clig` for `DFLT{dflt}` and `bass{dflt}`
 
 ### Test 8
 
@@ -67,14 +67,14 @@
 ### Test 9
 
 **File**:    
-**Features**: `clig` for `bamu{dflt}`
+**Features**: `clig` for `bass{dflt}`
 
 ## Set 4
 
 ### Test 10
 
 **File**:    
-**Features**: `mark` for `DFLT{dflt}` and `bamu{dflt}`
+**Features**: `mark` for `DFLT{dflt}` and `bass{dflt}`
 
 ### Test 11
 
@@ -84,4 +84,4 @@
 ### Test 12
 
 **File**:    
-**Features**: `mark` for `bamu{dflt}`
+**Features**: `mark` for `bass{dflt}`
