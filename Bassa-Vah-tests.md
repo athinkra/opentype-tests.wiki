@@ -5,18 +5,18 @@
 ### Test 1
 
 **File**: http://athinkra.github.io/opentype-tests/bass/test/test01.html   
-**Features**: rlig for DFLT{dflt} and bamu{dflt}
+**Features**: `rlig` for `DFLT{dflt}` and `bamu{dflt}`
 
 ### Test 2
 
 
 **File**: http://athinkra.github.io/opentype-tests/bass/test/test02.html   
-**Features**: rlig for DFLT{dflt}
+**Features**: `rlig` for `DFLT{dflt}`
 
 ### Test 3
 
 **File**: http://athinkra.github.io/opentype-tests/bass/test/test03.html   
-**Features**: rlig for bamu{dflt}
+**Features**: `rlig` for `bamu{dflt}`
 
 ### Set 1 results
 
@@ -34,3 +34,54 @@
 
 **Y** = correct rendering of vowel and tones  
 **N** = vowel and tone combinations do not render correctly
+
+## Set 2
+
+### Test 4
+
+**File**:    
+**Features**: `liga` for `DFLT{dflt}` and `bamu{dflt}`
+
+### Test 5
+
+**File**:    
+**Features**: `liga` for `DFLT{dflt}`
+
+### Test 6
+
+**File**:    
+**Features**: `liga` for `bamu{dflt}`
+
+## Set 3
+
+### Test 7
+
+**File**:    
+**Features**: `clig` for `DFLT{dflt}` and `bamu{dflt}`
+
+### Test 8
+
+**File**:    
+**Features**: `clig` for `DFLT{dflt}`
+
+### Test 9
+
+**File**:    
+**Features**: `clig` for `bamu{dflt}`
+
+## Set 4
+
+### Test 10
+
+**File**:    
+**Features**: `mark` for `DFLT{dflt}` and `bamu{dflt}`
+
+### Test 11
+
+**File**:    
+**Features**: `mark` for `DFLT{dflt}`
+
+### Test 12
+
+**File**:    
+**Features**: `mark` for `bamu{dflt}`
