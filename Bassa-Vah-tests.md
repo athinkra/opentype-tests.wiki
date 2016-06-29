@@ -31,3 +31,6 @@
 | IE11 on Win7     |        |        |        |       |
 | Android          |        |        |        |       |
 | iOS              |        |        |        |       |
+
+**Y** = correct rendering of vowel and tones  
+**N** = vowel and tone combinations do not render correctly
