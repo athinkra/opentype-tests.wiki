@@ -10,8 +10,8 @@
 | Firefox          | Y      |       |
 | Chrome           | Y      |       |
 | Safari           | N      |       |
-| Edge on Win10    |        |       |
-| IE11 on Win10    |        |       |
+| Edge on Win10    | N      |       |
+| IE11 on Win10    | Y      |       |
 | IE11 on Win 8.1  |        |       |
 | IE11 on Win7     |        |       |
 | Android          |        |       |
@@ -27,8 +27,8 @@
 | Firefox          | Y      |       |
 | Chrome           | Y      |       |
 | Safari           | N      |       |
-| Edge on Win10    |        |       |
-| IE11 on Win10    |        |       |
+| Edge on Win10    | N      |       |
+| IE11 on Win10    | Y      |       |
 | IE11 on Win 8.1  |        |       |
 | IE11 on Win7     |        |       |
 | Android          |        |       |
@@ -41,11 +41,11 @@
 
 | Browser          | Result | Notes |
 | ---------------- | ------ | ----- |
-| Firefox          |       |       |
-| Chrome           |       |       |
-| Safari           |       |       |
-| Edge on Win10    |        |       |
-| IE11 on Win10    |        |       |
+| Firefox          | Y      |       |
+| Chrome           | Y      |       |
+| Safari           | Y      |       |
+| Edge on Win10    | N      |       |
+| IE11 on Win10    | Y      |       |
 | IE11 on Win 8.1  |        |       |
 | IE11 on Win7     |        |       |
 | Android          |        |       |
