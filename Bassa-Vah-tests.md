@@ -20,18 +20,19 @@
 
 ### Set 1 results
 
-| Browser          | Test 1 | Test 2 | Test 3 | Notes |
-| ---------------- | ------ | ------ | ------ | ----- |
-| Firefox          | Y      | Y      | Y      |       |
-| Chrome           | Y      | Y      | Y      |       |
-| Safari           | N      | Y      | Y      |       |
-| Edge on Win10    | N      | N      | Y      |       |
-| IE11 on Win10    | Y      | Y      | N      |       |
-| IE11 on Win 8.1  | N      | N      | N      |       |
-| IE11 on Win7     | N      | N      | N      |       |
-| IE10 on Win7     | N      | N      | N      |       |
-| Android          |        |        |        |       |
-| iOS              |        |        |        |       |
+| Browser               | Test 1 | Test 2 | Test 3 | Notes |
+| --------------------- | ------ | ------ | ------ | ----- |
+| Firefox               | Y      | Y      | Y      |       |
+| Chrome                | Y      | Y      | Y      |       |
+| Safari                | N      | Y      | Y      |       |
+| Edge on Win10         | N      | N      | Y      |       |
+| IE11 on Win10         | Y      | Y      | N      |       |
+| IE11 on Win 8.1       | N      | N      | N      |       |
+| IE11 on Win7          | N      | N      | N      |       |
+| IE10 on Win7          | N      | N      | N      |       |
+| Android (Jelly Bean)  | N      | N      | N      |       |
+| Android (Lollipop)    |        |        |        |       |
+| iOS                   |        |        |        |       |
 
 **Y** = correct rendering of vowel and tones  
 **N** = vowel and tone combinations do not render correctly
