@@ -29,6 +29,7 @@
 | IE11 on Win10    | Y      | Y      | N      |       |
 | IE11 on Win 8.1  | N      | N      | N      |       |
 | IE11 on Win7     | N      | N      | N      |       |
+| IE10 on Win7     | N      | N      | N      |       |
 | Android          |        |        |        |       |
 | iOS              |        |        |        |       |
 
