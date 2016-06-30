@@ -35,11 +35,6 @@
 | Android (Lollipop)    |        |        |        |       |
 | iOS                   |        |        |        |       |
 
-Android 4.4.4
-
-Chrome 
-
-
 **Y** = correct rendering of vowel and tones  
 **N** = vowel and tone combinations do not render correctly
 
@@ -47,18 +42,35 @@ Chrome
 
 ### Test 4
 
-**File**:    
+**File**: http://athinkra.github.io/opentype-tests/bass/test/test04.html    
 **Features**: `liga` for `DFLT{dflt}` and `bass{dflt}`
 
 ### Test 5
 
-**File**:    
+**File**: http://athinkra.github.io/opentype-tests/bass/test/test05.html    
 **Features**: `liga` for `DFLT{dflt}`
 
 ### Test 6
 
-**File**:    
+**File**: http://athinkra.github.io/opentype-tests/bass/test/test06.html   
 **Features**: `liga` for `bass{dflt}`
+
+### Set 2 results
+
+| Browser               | Test 1 | Test 2 | Test 3 | Notes |
+| --------------------- | ------ | ------ | ------ | ----- |
+| Firefox               | Y      | Y      | Y      |       |
+| Chrome                | Y      | Y      | Y      |       |
+| Safari                | N      | Y      | N      |       |
+| Edge on Win10         | Y      | N      | Y      |       |
+| IE11 on Win10         | Y      | Y      | N      |       |
+| IE11 on Win 8.1       | N      | N      | N      |       |
+| IE11 on Win7          | N      | N      | N      |       |
+| IE10 on Win7          | N      | N      | N      |       |
+| Android (Jelly Bean)  | N      | N      | N      |Tested with default Android browser on Android 4.1.2       |
+| Android (Lollipop)    |        |        |        |       |
+| iOS                   |        |        |        |       |
+
 
 ## Set 3
 
