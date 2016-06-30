@@ -30,9 +30,15 @@
 | IE11 on Win 8.1       | N      | N      | N      |       |
 | IE11 on Win7          | N      | N      | N      |       |
 | IE10 on Win7          | N      | N      | N      |       |
-| Android (Jelly Bean)  | N      | N      | N      |       |
+| Android (Jelly Bean)  | N      | N      | N      |Tested with default Android browser on Android 4.1.2       |
+| Android (KitKat)      | N      | N      | N      |Tested with Chrome 51.0.2704.81 on Android 4.4.4           |
 | Android (Lollipop)    |        |        |        |       |
 | iOS                   |        |        |        |       |
+
+Android 4.4.4
+
+Chrome 
+
 
 **Y** = correct rendering of vowel and tones  
 **N** = vowel and tone combinations do not render correctly
