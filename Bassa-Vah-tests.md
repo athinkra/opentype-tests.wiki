@@ -33,7 +33,7 @@
 | Android (Jelly Bean)  | N      | N      | N      |Tested with default Android browser on Android 4.1.2       |
 | Android (KitKat)      | N      | N      | N      |Tested with Chrome 51.0.2704.81 on Android 4.4.4           |
 | Android (Lollipop)    | N      | N      | N      |Android Browser and Chrome fail to render. Firefox is OK   |
-| iOS                   |        |        |        |       |
+| iOS                   | N      | Y      | N      |Same results for Safari, Firefox and Chrome       |
 
 **Y** = correct rendering of vowel and tones  
 **N** = vowel and tone combinations do not render correctly
@@ -69,8 +69,7 @@
 | IE10 on Win7          | N      | N      | N      |       |
 | Android (Jelly Bean)  | N      | N      | N      |Tested with default Android browser on Android 4.1.2       |
 | Android (Lollipop)    | N      | N      | N      |Android Browser and Chrome fail to render. Firefox is OK   |
-| iOS                   |        |        |        |       |
-
+| iOS                   | N      | Y      | N      |Same results for Safari, Firefox and Chrome       |
 
 ## Set 3
 
